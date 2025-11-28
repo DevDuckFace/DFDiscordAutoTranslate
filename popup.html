@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discord Translator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Discord Translator</h1>
+      <label class="switch">
+        <input type="checkbox" id="toggle-translation">
+        <span class="slider round"></span>
+      </label>
+    </header>
+    
+    <main>
+      <div class="setting-group">
+        <label for="target-lang">Traduzir para:</label>
+        <select id="target-lang">
+          <option value="pt">Português</option>
+          <option value="en">Inglês</option>
+          <option value="es">Espanhol</option>
+          <option value="fr">Francês</option>
+          <option value="de">Alemão</option>
+          <option value="it">Italiano</option>
+          <option value="ja">Japonês</option>
+          <option value="ko">Coreano</option>
+          <option value="zh">Chinês</option>
+          <option value="ru">Russo</option>
+        </select>
+      </div>
+      
+      <div class="status-message" id="status-msg"></div>
+    </main>
+
+    <footer>
+      <button id="save-btn">Salvar Configurações</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
