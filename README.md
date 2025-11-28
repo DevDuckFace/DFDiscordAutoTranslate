@@ -1,42 +1,42 @@
 # Discord Web Translator
 
-Extensão para Google Chrome que traduz automaticamente as mensagens do Discord Web para o idioma de sua preferência.
+Extension for Google Chrome that automatically translates Discord Web messages into the language of your choice.
 
-## Funcionalidades
+## Features
 
-- **Tradução Automática**: Traduz novas mensagens assim que elas chegam.
-- **Seleção de Idioma**: Suporte para vários idiomas (Português, Inglês, Espanhol, etc.).
-- **Integração Visual**: As traduções aparecem logo abaixo da mensagem original.
-- **Toggle Fácil**: Ative ou desative a tradução rapidamente através do popup.
+* **Automatic Translation**: Translates new messages as soon as they arrive.
+* **Language Selection**: Support for multiple languages (Portuguese, English, Spanish, etc.).
+* **Visual Integration**: Translations appear right below the original message.
+* **Easy Toggle**: Quickly enable or disable translation through the popup.
 
-## Como Instalar
+## How to Install
 
-Como esta extensão não está na Chrome Web Store, você precisa instalá-la manualmente (Modo Desenvolvedor):
+Since this extension is not on the Chrome Web Store, you need to install it manually (Developer Mode):
 
-1. Baixe ou clone este repositório em seu computador.
-2. Abra o Google Chrome e digite `chrome://extensions` na barra de endereços.
-3. No canto superior direito, ative a opção **"Modo do desenvolvedor"**.
-4. Clique no botão **"Carregar sem compactação"** (Load unpacked).
-5. Selecione a pasta `discord-translator-extension` onde os arquivos foram salvos.
-6. A extensão será instalada e o ícone aparecerá na barra de ferramentas do Chrome.
+1. Download or clone this repository to your computer.
+2. Open Google Chrome and type `chrome://extensions` in the address bar.
+3. In the upper right corner, enable **"Developer mode"**.
+4. Click the **"Load unpacked"** button.
+5. Select the `discord-translator-extension` folder where the files were saved.
+6. The extension will be installed and the icon will appear in the Chrome toolbar.
 
-## Como Usar
+## How to Use
 
-1. Abra o [Discord Web](https://discord.com/app) no Chrome.
-2. Clique no ícone da extensão na barra de ferramentas.
-3. Selecione o idioma para o qual deseja traduzir (ex: "Português").
-4. Ative a chave "Traduzir".
-5. Clique em "Salvar Configurações".
-6. As mensagens no chat começarão a ser traduzidas automaticamente.
+1. Open [Discord Web](https://discord.com/app) in Chrome.
+2. Click the extension icon in the toolbar.
+3. Select the language you want to translate to (e.g., "Portuguese").
+4. Turn on the "Translate" switch.
+5. Click "Save Settings".
+6. Messages in the chat will start being translated automatically.
 
-## Notas Técnicas
+## Technical Notes
 
-- A extensão usa a API pública do Google Translate. O uso excessivo pode causar bloqueios temporários de IP pela API.
-- Se o layout do Discord mudar significativamente, a extensão pode precisar de atualizações nos seletores de CSS (`content.js`).
+* The extension uses the public Google Translate API. Excessive use may cause temporary IP blocks by the API.
+* If Discord’s layout changes significantly, the extension may require updates to the CSS selectors (`content.js`).
 
-## Estrutura de Arquivos
+## File Structure
 
-- `manifest.json`: Configuração da extensão.
-- `popup.html/js/css`: Interface de configuração.
-- `content.js`: Script que roda na página do Discord para ler e modificar o DOM.
-- `background.js`: Script de fundo para fazer chamadas de API (evitando problemas de CORS).
+* `manifest.json`: Extension configuration.
+* `popup.html/js/css`: Configuration interface.
+* `content.js`: Script that runs on the Discord page to read and modify the DOM.
+* `background.js`: Background script to make API calls (avoiding CORS issues).
